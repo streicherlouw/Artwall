@@ -8,6 +8,8 @@
   "mapSize": 11,
   "shuffle": false,
   "useFolderTiming": true,
+  "showFolderTitle": true,
+  "fillScreen": false,
   "album": "all",
   "wakeDisplay": true,
   "runtimeDirectory": "/run/user/1000",

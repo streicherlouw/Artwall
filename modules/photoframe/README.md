@@ -137,6 +137,8 @@ The slideshow configuration page has scrollable **Artists** and **Movements** ch
 
 When the selected root album is **Pictures** (case insensitive), its immediate child folders are shuffled as groups. Every image from one child plays in natural relative filename order before moving to the next child. Deeper descendants stay with their immediate child; root-level images form their own group. Pictures overrides the image-shuffle checkbox. Other albums keep their existing shuffle behavior. Folder ordering is randomized each time the player playlist loads; it repeats that folder sequence until the next load. No files are copied to make these groups.
 
+Playback settings include **Show folder title** and **Fill screen**. Folder titles appear in the lower-left label area for photo collages; artist names remain visible for artwork. Fill screen preserves image proportions while cropping edges as needed. Saving playback settings reloads an active slideshow so the new options take effect immediately.
+
 ### Playback album navigation
 
 The Album selector has Folders, Art Movements and Artists sections. Movements and artists are alphabetical. Pictures folders appear as an indented tree, including nested descendants with supported images; the selected folder’s full path appears below the selector. Selecting a Pictures subfolder plays only its subtree in natural filename order. Selecting Pictures retains shuffled child-folder playback. Subfolder choices do not create additional HomeKit switches.
